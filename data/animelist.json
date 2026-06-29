@@ -1,0 +1,1684 @@
+[
+  {
+    "id": "5114",
+    "rank": 1,
+    "malId": 5114,
+    "title": "Fullmetal Alchemist: Brotherhood",
+    "studio": "Bones",
+    "description": "Universally considered the most complete, perfectly paced shonen adaptation.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2009,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "11061",
+    "rank": 2,
+    "malId": 11061,
+    "title": "Hunter x Hunter (2011)",
+    "studio": "Madhouse",
+    "description": "Deconstructs typical battle tropes with an incredibly deep magic system (Nen).",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2011,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "21",
+    "rank": 3,
+    "malId": 21,
+    "title": "One Piece",
+    "studio": "Toei Animation",
+    "description": "Unmatched world-building, grand lore, and unparalleled emotional peaks.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "watching",
+    "year": 1999,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "16498",
+    "rank": 4,
+    "malId": 16498,
+    "title": "Attack on Titan",
+    "studio": "Wit / MAPPA",
+    "description": "A masterclass in dark fantasy, continuous plot twists, and high-stakes tension.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2013,
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Mystery"
+    ]
+  },
+  {
+    "id": "40748",
+    "rank": 5,
+    "malId": 40748,
+    "title": "Jujutsu Kaisen",
+    "studio": "MAPPA",
+    "description": "Kinetic, modern animation paired with brutal stakes and incredible fight choreography.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "watching",
+    "year": 2020,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Supernatural"
+    ]
+  },
+  {
+    "id": "38000",
+    "rank": 6,
+    "malId": 38000,
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "studio": "Ufotable",
+    "description": "Revolutionized modern anime production values and cinematic visual effects.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2019,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Historical"
+    ]
+  },
+  {
+    "id": "1735",
+    "rank": 7,
+    "malId": 1735,
+    "title": "Naruto Shippuden",
+    "studio": "Studio Pierrot",
+    "description": "Defined an entire generation of anime culture and features legendary rivalries.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2007,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "813",
+    "rank": 8,
+    "malId": 813,
+    "title": "Dragon Ball Z",
+    "studio": "Toei Animation",
+    "description": "The godfather of modern battle shonen; responsible for bringing anime to the West.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 1989,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "32182",
+    "rank": 9,
+    "malId": 32182,
+    "title": "Mob Psycho 100",
+    "studio": "Bones",
+    "description": "Visually inventive animation with an incredibly wholesome message about self-growth.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2016,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Supernatural"
+    ]
+  },
+  {
+    "id": "2001",
+    "rank": 10,
+    "malId": 2001,
+    "title": "Gurren Lagann",
+    "studio": "Gainax",
+    "description": "Pure hype, escalating stakes, and anti-nihilistic mech action.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2007,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Mecha",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "9253",
+    "rank": 11,
+    "malId": 9253,
+    "title": "Steins;Gate",
+    "studio": "White Fox",
+    "description": "Arguably the greatest time-travel thriller ever written in fiction.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2011,
+    "genres": [
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "1",
+    "rank": 12,
+    "malId": 1,
+    "title": "Cowboy Bebop",
+    "studio": "Sunrise",
+    "description": "Masterful space-western blending episodic melancholy, jazz, and adult themes.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "on-hold",
+    "year": 1998,
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "30",
+    "rank": 13,
+    "malId": 30,
+    "title": "Neon Genesis Evangelion",
+    "studio": "Gainax",
+    "description": "Deconstructs the mecha genre to deliver a devastating psychological character study.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "completed",
+    "year": 1995,
+    "genres": [
+      "Drama",
+      "Mecha",
+      "Psychological",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "19",
+    "rank": 14,
+    "malId": 19,
+    "title": "Monster",
+    "studio": "Madhouse",
+    "description": "A slow-burn, ultra-realistic psychological thriller set in post-Cold War Germany.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "on-hold",
+    "year": 2004,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Psychological",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "37521",
+    "rank": 15,
+    "malId": 37521,
+    "title": "Vinland Saga",
+    "studio": "Wit / MAPPA",
+    "description": "A brilliant historical epic tracking a brutal cycle of revenge and the path to peace.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "completed",
+    "year": 2019,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Historical"
+    ]
+  },
+  {
+    "id": "1575",
+    "rank": 16,
+    "malId": 1575,
+    "title": "Code Geass: Lelouch of the Rebellion",
+    "studio": "Sunrise",
+    "description": "Peak tactical drama featuring one of the most iconic anti-heroes and anime endings.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "completed",
+    "year": 2006,
+    "genres": [
+      "Action",
+      "Drama",
+      "Mecha",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "42310",
+    "rank": 17,
+    "malId": 42310,
+    "title": "Cyberpunk: Edgerunners",
+    "studio": "Trigger",
+    "description": "A neon-soaked, tragic romance and high-speed ride through Night City.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "completed",
+    "year": 2022,
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "13601",
+    "rank": 18,
+    "malId": 13601,
+    "title": "Psycho-Pass (Season 1)",
+    "studio": "Production I.G",
+    "description": "A brilliant cyberpunk detective drama tackling utilitarianism and surveillance state.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "completed",
+    "year": 2012,
+    "genres": [
+      "Action",
+      "Psychological",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "33",
+    "rank": 19,
+    "malId": 33,
+    "title": "Berserk (1997)",
+    "studio": "OLM",
+    "description": "Dark fantasy perfection; a tragic, character-driven masterpiece with a haunting atmosphere.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "completed",
+    "year": 1997,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Dark Fantasy",
+      "Horror"
+    ]
+  },
+  {
+    "id": "1535",
+    "rank": 20,
+    "malId": 1535,
+    "title": "Death Note",
+    "studio": "Madhouse",
+    "description": "The ultimate psychological cat-and-mouse game between two geniuses.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "completed",
+    "year": 2006,
+    "genres": [
+      "Mystery",
+      "Psychological",
+      "Supernatural",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "52991",
+    "rank": 21,
+    "malId": 52991,
+    "title": "Frieren: Beyond Journey's End",
+    "studio": "Madhouse",
+    "description": "A poetic, melancholic fantasy examining the passage of time and human connection.",
+    "category": "Slice of Life & Drama",
+    "type": "series",
+    "status": "completed",
+    "year": 2023,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "33352",
+    "rank": 22,
+    "malId": 33352,
+    "title": "Violet Evergarden",
+    "studio": "Kyoto Animation",
+    "description": "Breathtakingly beautiful animation paired with a soul-crushing emotional arc.",
+    "category": "Slice of Life & Drama",
+    "type": "series",
+    "status": "completed",
+    "year": 2018,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Slice of Life"
+    ]
+  },
+  {
+    "id": "31646",
+    "rank": 23,
+    "malId": 31646,
+    "title": "March Comes in Like a Lion",
+    "studio": "Shaft",
+    "description": "A poignant, realistic exploration of depression, healing, and finding community.",
+    "category": "Slice of Life & Drama",
+    "type": "series",
+    "status": "completed",
+    "year": 2016,
+    "genres": [
+      "Drama",
+      "Slice of Life"
+    ]
+  },
+  {
+    "id": "4181",
+    "rank": 24,
+    "malId": 4181,
+    "title": "Clannad: After Story",
+    "studio": "Kyoto Animation",
+    "description": "The undisputed heavyweight champ of emotional, life-affirming tearjerkers.",
+    "category": "Slice of Life & Drama",
+    "type": "series",
+    "status": "completed",
+    "year": 2008,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life",
+      "Supernatural"
+    ]
+  },
+  {
+    "id": "23273",
+    "rank": 25,
+    "malId": 23273,
+    "title": "Your Lie in April",
+    "studio": "A-1 Pictures",
+    "description": "A vibrant, musically driven tragedy about trauma, passion, and young love.",
+    "category": "Slice of Life & Drama",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2014,
+    "genres": [
+      "Drama",
+      "Music",
+      "Romance",
+      "Slice of Life"
+    ]
+  },
+  {
+    "id": "38680",
+    "rank": 26,
+    "malId": 38680,
+    "title": "Fruits Basket (2019)",
+    "studio": "TMS Entertainment",
+    "description": "A complete, profound masterwork of generational trauma, healing, and romance.",
+    "category": "Slice of Life & Drama",
+    "type": "series",
+    "status": "completed",
+    "year": 2019,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life"
+    ]
+  },
+  {
+    "id": "457",
+    "rank": 27,
+    "malId": 457,
+    "title": "Mushishi",
+    "studio": "Artland",
+    "description": "Episodic, atmospheric, and deeply calming supernatural folklore storytelling.",
+    "category": "Slice of Life & Drama",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2005,
+    "genres": [
+      "Adventure",
+      "Mystery",
+      "Slice of Life",
+      "Supernatural"
+    ]
+  },
+  {
+    "id": "28851",
+    "rank": 28,
+    "malId": 28851,
+    "title": "A Silent Voice",
+    "studio": "Kyoto Animation",
+    "description": "A profound, painfully realistic film addressing bullying, redemption, and self-worth.",
+    "category": "Slice of Life & Drama",
+    "type": "movie",
+    "status": "completed",
+    "year": 2016,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life"
+    ]
+  },
+  {
+    "id": "37999",
+    "rank": 29,
+    "malId": 37999,
+    "title": "Kaguya-sama: Love is War",
+    "studio": "A-1 Pictures",
+    "description": "The undisputed modern king of romantic comedies; brilliantly written tactical humor.",
+    "category": "Slice of Life & Drama",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2019,
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ]
+  },
+  {
+    "id": "877",
+    "rank": 30,
+    "malId": 877,
+    "title": "Nana",
+    "studio": "Madhouse",
+    "description": "A mature, authentic, and heartbreaking look at adulthood, music, and relationships.",
+    "category": "Slice of Life & Drama",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2006,
+    "genres": [
+      "Drama",
+      "Music",
+      "Romance",
+      "Slice of Life"
+    ]
+  },
+  {
+    "id": "20583",
+    "rank": 31,
+    "malId": 20583,
+    "title": "Haikyu!!",
+    "studio": "Production I.G",
+    "description": "High-energy sports writing that makes you care deeply about every single character.",
+    "category": "Sports & Strategy",
+    "type": "series",
+    "status": "completed",
+    "year": 2014,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Sports"
+    ]
+  },
+  {
+    "id": "263",
+    "rank": 32,
+    "malId": 263,
+    "title": "Hajime no Ippo",
+    "studio": "Madhouse",
+    "description": "Visceral, hard-hitting boxing action paired with an excellent under-dog arc.",
+    "category": "Sports & Strategy",
+    "type": "series",
+    "status": "watching",
+    "year": 2000,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Sports"
+    ]
+  },
+  {
+    "id": "1085",
+    "rank": 33,
+    "malId": 1085,
+    "title": "Slam Dunk",
+    "studio": "Toei Animation",
+    "description": "The definitive basketball classic that inspired an entire generation of real-world athletes.",
+    "category": "Sports & Strategy",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 1993,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Sports"
+    ]
+  },
+  {
+    "id": "37965",
+    "rank": 34,
+    "malId": 37965,
+    "title": "Run with the Wind",
+    "studio": "Production I.G",
+    "description": "A profoundly mature sports anime about a ragtag college group learning to run together.",
+    "category": "Sports & Strategy",
+    "type": "series",
+    "status": "completed",
+    "year": 2018,
+    "genres": [
+      "Drama",
+      "Sports"
+    ]
+  },
+  {
+    "id": "49596",
+    "rank": 35,
+    "malId": 49596,
+    "title": "Blue Lock",
+    "studio": "Eight Bit",
+    "description": "Replaces the standard 'power of friendship' sports trope with cutthroat egoism.",
+    "category": "Sports & Strategy",
+    "type": "series",
+    "status": "watching",
+    "year": 2022,
+    "genres": [
+      "Sports"
+    ]
+  },
+  {
+    "id": "39535",
+    "rank": 36,
+    "malId": 39535,
+    "title": "Mushoku Tensei: Jobless Reincarnation",
+    "studio": "Studio Bind",
+    "description": "Outstanding world-building and rich fantasy animation that redefined modern isekai production.",
+    "category": "Sports & Strategy",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2021,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "31240",
+    "rank": 37,
+    "malId": 31240,
+    "title": "Re:Zero - Starting Life in Another World",
+    "studio": "White Fox",
+    "description": "A psychological dark fantasy focusing on consequences, brutal loops, and trauma.",
+    "category": "Sports & Strategy",
+    "type": "series",
+    "status": "completed",
+    "year": 2016,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Psychological"
+    ]
+  },
+  {
+    "id": "34599",
+    "rank": 38,
+    "malId": 34599,
+    "title": "Made in Abyss",
+    "studio": "Kinema Citrus",
+    "description": "A deceptive art style masking a deeply dark, haunting, and beautiful descent into the unknown.",
+    "category": "Sports & Strategy",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2017,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "37779",
+    "rank": 39,
+    "malId": 37779,
+    "title": "The Promised Neverland (Season 1)",
+    "studio": "CloverWorks",
+    "description": "High-intensity thriller escape room format with exceptional pacing.",
+    "category": "Sports & Strategy",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2019,
+    "genres": [
+      "Mystery",
+      "Sci-Fi",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "30831",
+    "rank": 40,
+    "malId": 30831,
+    "title": "Konosuba",
+    "studio": "Studio Deen",
+    "description": "A brilliant, chaotic parody of every single fantasy and isekai trope.",
+    "category": "Sports & Strategy",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2016,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "199",
+    "rank": 41,
+    "malId": 199,
+    "title": "Spirited Away",
+    "studio": "Studio Ghibli / Miyazaki",
+    "description": "Academy Award-winning fantasy masterpiece of unmatched imagination.",
+    "category": "Cinematic Icons",
+    "type": "movie",
+    "status": "completed",
+    "year": 2001,
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Supernatural"
+    ]
+  },
+  {
+    "id": "32281",
+    "rank": 42,
+    "malId": 32281,
+    "title": "Your Name.",
+    "studio": "CoMix Wave / Shinkai",
+    "description": "A visual and musical triumph that became a global box office phenomenon.",
+    "category": "Cinematic Icons",
+    "type": "movie",
+    "status": "completed",
+    "year": 2016,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Supernatural"
+    ]
+  },
+  {
+    "id": "164",
+    "rank": 43,
+    "malId": 164,
+    "title": "Princess Mononoke",
+    "studio": "Studio Ghibli / Miyazaki",
+    "description": "A brilliant, complex epic pitting environmentalism against human progress.",
+    "category": "Cinematic Icons",
+    "type": "movie",
+    "status": "completed",
+    "year": 1997,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "437",
+    "rank": 44,
+    "malId": 437,
+    "title": "Perfect Blue",
+    "studio": "Madhouse / Kon",
+    "description": "A mind-bending psychological horror movie detailing the loss of identity in pop culture.",
+    "category": "Cinematic Icons",
+    "type": "movie",
+    "status": "completed",
+    "year": 1997,
+    "genres": [
+      "Drama",
+      "Horror",
+      "Psychological"
+    ]
+  },
+  {
+    "id": "47",
+    "rank": 45,
+    "malId": 47,
+    "title": "Akira",
+    "studio": "TMS / Otomo",
+    "description": "The definitive cyberpunk film that changed global animation history forever.",
+    "category": "Cinematic Icons",
+    "type": "movie",
+    "status": "completed",
+    "year": 1988,
+    "genres": [
+      "Action",
+      "Drama",
+      "Horror",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "918",
+    "rank": 46,
+    "malId": 918,
+    "title": "Gintama",
+    "studio": "Sunrise",
+    "description": "Seamlessly transitions from hysterical pop-culture parody to peak serious action.",
+    "category": "Cinematic Icons",
+    "type": "series",
+    "status": "completed",
+    "year": 2006,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Parody",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "205",
+    "rank": 47,
+    "malId": 205,
+    "title": "Samurai Champloo",
+    "studio": "Manglobe",
+    "description": "Hip-hop meets Edo-era samurai in a style-drenched episodic journey.",
+    "category": "Cinematic Icons",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2004,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Historical"
+    ]
+  },
+  {
+    "id": "5081",
+    "rank": 48,
+    "malId": 5081,
+    "title": "Monogatari Series",
+    "studio": "Shaft",
+    "description": "Heavy dialogue, avant-garde framing, and incredibly clever wordplay.",
+    "category": "Cinematic Icons",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2009,
+    "genres": [
+      "Mystery",
+      "Psychological",
+      "Romance",
+      "Supernatural"
+    ]
+  },
+  {
+    "id": "1225",
+    "rank": 49,
+    "malId": 1225,
+    "title": "Ouran High School Host Club",
+    "studio": "Bones",
+    "description": "The peak satire and affectionate parody of the shoujo romance genre.",
+    "category": "Cinematic Icons",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2006,
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ]
+  },
+  {
+    "id": "10165",
+    "rank": 50,
+    "malId": 10165,
+    "title": "Nichijou (My Ordinary Life)",
+    "studio": "Kyoto Animation",
+    "description": "Absurdist, high-budget slapstick comedy that turns boring daily tasks into world-ending action.",
+    "category": "Cinematic Icons",
+    "type": "series",
+    "status": "dropped",
+    "year": 2011,
+    "genres": [
+      "Comedy",
+      "Slice of Life"
+    ]
+  },
+  {
+    "id": "10620",
+    "rank": 51,
+    "malId": 10620,
+    "title": "Future Diary",
+    "studio": "Asread",
+    "description": "A dark psychological survival thriller where contestants use diaries that predict the future to eliminate one another.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "completed",
+    "year": 2011,
+    "genres": [
+      "Action",
+      "Mystery",
+      "Psychological",
+      "Supernatural",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "52299",
+    "rank": 52,
+    "malId": 52299,
+    "title": "Solo Leveling",
+    "studio": "A-1 Pictures",
+    "description": "In a world where hunters must battle deadly monsters to protect mankind, the weakest hunter Sung Jin-woo finds himself in a struggle for survival that grants him a unique leveling system.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2024,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "44511",
+    "rank": 53,
+    "malId": 44511,
+    "title": "Chainsaw Man",
+    "studio": "MAPPA",
+    "description": "A young man named Denji merges with a chainsaw devil to become Chainsaw Man, fighting devils for the Public Safety Division.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "completed",
+    "year": 2022,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Dark Fantasy",
+      "Gore"
+    ]
+  },
+  {
+    "id": "141347",
+    "rank": 54,
+    "malId": 141347,
+    "title": "Daemons of the Shadow Realm",
+    "studio": "Bones",
+    "description": "A supernatural action adventure following twins Yuru and Asa in a world where humans command powerful entities known as Daemons.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "watching",
+    "year": 2026,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Supernatural"
+    ],
+    "imageUrl": "/uploads/daemons-of-the-shadow-realm.jpg"
+  },
+  {
+    "id": "46569",
+    "rank": 55,
+    "malId": 46569,
+    "title": "Hell's Paradise",
+    "studio": "MAPPA",
+    "description": "A group of death row convicts and their executioners are sent to a mysterious island to retrieve the Elixir of Life.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "completed",
+    "year": 2023,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Gore"
+    ]
+  },
+  {
+    "id": "35507",
+    "rank": 56,
+    "malId": 35507,
+    "title": "Classroom of the Elite",
+    "studio": "Lerche",
+    "description": "In a prestigious high school where merit is everything, Kiyotaka Ayanokouji navigates the cutthroat class ranks from the shadows.",
+    "category": "Sports & Strategy",
+    "type": "series",
+    "status": "completed",
+    "year": 2017,
+    "genres": [
+      "Drama",
+      "Psychological"
+    ]
+  },
+  {
+    "id": "225",
+    "rank": 57,
+    "malId": 225,
+    "title": "Dragon Ball GT",
+    "studio": "Toei Animation",
+    "description": "Goku is accidentally turned back into a child and must travel across the galaxy to retrieve the Black Star Dragon Balls.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 1996,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "30694",
+    "rank": 58,
+    "malId": 30694,
+    "title": "Dragon Ball Super",
+    "studio": "Toei Animation",
+    "description": "Following the defeat of Majin Buu, Goku and his friends face new threats from parallel universes and gods of destruction.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2015,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "57500",
+    "rank": 59,
+    "malId": 57500,
+    "title": "Dragon Ball Daima",
+    "studio": "Toei Animation",
+    "description": "Due to a conspiracy, Goku and his friends are turned small. To solve things, they head off to a new world.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2024,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "imageUrl": "/uploads/dragon-ball-daima.png"
+  },
+  {
+    "id": "30276",
+    "rank": 60,
+    "malId": 30276,
+    "title": "One Punch Man",
+    "studio": "Madhouse",
+    "description": "Saitama is a hero who can defeat any opponent with a single punch, but suffers from an existential crisis due to his unmatched power.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2015,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "40591",
+    "rank": 61,
+    "malId": 40591,
+    "title": "Tower of God",
+    "studio": "Telecom Animation Film",
+    "description": "A boy named Bam enters a mysterious tower to find his friend Rachel, facing deadly challenges on each floor.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2020,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Mystery"
+    ],
+    "imageUrl": "/uploads/tower-of-god.png"
+  },
+  {
+    "id": "49818",
+    "rank": 62,
+    "malId": 49818,
+    "title": "Lord of the Mysteries",
+    "studio": "G.CMay Animation & Film",
+    "description": "A Victorian-era occult fantasy where Zhou Mingrui is reincarnated as Klein Moretti in a world of steam, airships, and magical potions.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2025,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Mystery",
+      "Supernatural"
+    ]
+  },
+  {
+    "id": "54900",
+    "rank": 63,
+    "malId": 54900,
+    "title": "Wind Breaker",
+    "studio": "CloverWorks",
+    "description": "Haruka Sakura transfers to Furin High, a school of delinquents who protect their town rather than cause trouble.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2024,
+    "genres": [
+      "Action",
+      "Drama"
+    ]
+  },
+  {
+    "id": "31964",
+    "rank": 64,
+    "malId": 31964,
+    "title": "My Hero Academia",
+    "studio": "Bones",
+    "description": "In a world where almost everyone has a superpower known as a Quirk, Izuku Midoriya receives the legendary Quirk One For All.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2016,
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "34572",
+    "rank": 65,
+    "malId": 34572,
+    "title": "Black Clover",
+    "studio": "Studio Pierrot",
+    "description": "Asta, a boy born without magic in a world where magic is everything, strives to become the Wizard King using anti-magic swords.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2017,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "35790",
+    "rank": 66,
+    "malId": 35790,
+    "title": "The Rising of the Shield Hero",
+    "studio": "Kinema Citrus",
+    "description": "Naofumi Iwatani is summoned to another world as the Shield Hero, only to be betrayed and forced to rebuild his reputation from scratch.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2019,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "14719",
+    "rank": 67,
+    "malId": 14719,
+    "title": "JoJo's Bizarre Adventure",
+    "studio": "David Production",
+    "description": "The multi-generational saga of the Joestar family, who battle supernatural foes using unique abilities like Stand powers.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "completed",
+    "year": 2012,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Supernatural"
+    ]
+  },
+  {
+    "id": "6702",
+    "rank": 68,
+    "malId": 6702,
+    "title": "Fairy Tail",
+    "studio": "A-1 Pictures",
+    "description": "Lucy Heartfilia joins the chaotic and famous Fairy Tail guild, embarking on adventures with fire wizard Natsu Dragneel.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2009,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "11757",
+    "rank": 69,
+    "malId": 11757,
+    "title": "Sword Art Online",
+    "studio": "A-1 Pictures",
+    "description": "Players logged into a massive virtual reality MMORPG discover they are trapped and must beat the game to survive.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2012,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Romance",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "52588",
+    "rank": 70,
+    "malId": 52588,
+    "title": "Kaiju No. 8",
+    "studio": "Production I.G",
+    "description": "Kafka Hibino, a cleaner of kaiju corpses, gains the ability to transform into a humanoid kaiju and tries to join the Defense Force.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2024,
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "42249",
+    "rank": 71,
+    "malId": 42249,
+    "title": "Tokyo Revengers",
+    "studio": "LIDENFILMS",
+    "description": "Takemichi Hanagaki travels 12 years back in time to prevent the death of his middle school girlfriend by climbing the ranks of the Tokyo Manji Gang.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2021,
+    "genres": [
+      "Action",
+      "Drama",
+      "Supernatural"
+    ]
+  },
+  {
+    "id": "34566",
+    "rank": 72,
+    "malId": 34566,
+    "title": "Boruto: Naruto Next Generations",
+    "studio": "Studio Pierrot",
+    "description": "Naruto's son Boruto follows his own ninja path, forging new bonds amidst modern technology and ancient threats.",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2017,
+    "genres": [
+      "Action",
+      "Adventure"
+    ]
+  },
+  {
+    "id": "20507",
+    "rank": 73,
+    "malId": 20507,
+    "title": "Noragami",
+    "studio": "Bones",
+    "description": "Yato, a minor god searching for followers, crosses paths with a human girl named Hiyori, leading to supernatural adventures.",
+    "category": "Slice of Life & Drama",
+    "type": "series",
+    "status": "completed",
+    "year": 2014,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy",
+      "Supernatural"
+    ]
+  },
+  {
+    "id": "51262",
+    "rank": 74,
+    "malId": 51262,
+    "title": "Witch Hat Atelier",
+    "studio": "Bug Films",
+    "description": "Coco, a young village girl who dreams of becoming a witch, becomes a witch's apprentice after accidentally discovering the secret of magic.",
+    "category": "Slice of Life & Drama",
+    "type": "series",
+    "status": "plan-to-watch",
+    "year": 2026,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "imageUrl": "/uploads/witch-hat-atelier.jpg"
+  },
+  {
+    "id": "22535",
+    "rank": 75,
+    "malId": 22535,
+    "title": "Parasyte -the maxim-",
+    "studio": "Madhouse",
+    "description": "A high school boy's right hand is possessed by a parasitic alien, forcing them into a symbiosis to survive against other predatory parasites.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "completed",
+    "year": 2014,
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "38691",
+    "rank": 76,
+    "malId": 38691,
+    "title": "Dr. STONE",
+    "studio": "TMS Entertainment",
+    "description": "A mysterious light turns humanity to stone. Thousands of years later, genius Senku Ishigami awakens to rebuild civilization with science.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "completed",
+    "year": 2019,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "56009",
+    "rank": 77,
+    "malId": 56009,
+    "title": "Sentenced to Be a Hero",
+    "studio": "Studio Kai",
+    "description": "A dark fantasy where criminals are sentenced to fight as expendable heroes in a penal unit against endless monster invasions.",
+    "category": "Sci-Fi & Seinen",
+    "type": "series",
+    "status": "completed",
+    "year": 2026,
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "578",
+    "rank": 78,
+    "malId": 578,
+    "title": "Grave of the Fireflies",
+    "studio": "Studio Ghibli",
+    "description": "In the aftermath of a World War II bombing, two orphaned children struggle to survive in the Japanese countryside. To Seita and his four-year-old sister, the helplessness and indifference of their countrymen is even more painful than the enemy rai...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "completed",
+    "year": 1988,
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": "16664",
+    "rank": 79,
+    "malId": 16664,
+    "title": "The Tale of The Princess Kaguya",
+    "studio": "Studio Ghibli",
+    "description": "Okina is a bamboo cutter in ancient rural Japan. One day in the forest, he finds a tiny baby in the folds of a bamboo shoot. He brings the creature home to his wife Ounaa and they decide to keep her and raise her as a princess. She is clearly not ...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "completed",
+    "year": 2013,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ]
+  },
+  {
+    "id": "431",
+    "rank": 80,
+    "malId": 431,
+    "title": "Howl‘s Moving Castle",
+    "studio": "Studio Ghibli",
+    "description": "Sophie, a quiet girl working in a hat shop, finds her life thrown into turmoil when she is literally swept off her feet by a handsome but mysterious wizard named Howl. The vain and vengeful Witch of the Waste, jealous of their friendship, puts a s...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "completed",
+    "year": 2004,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ]
+  },
+  {
+    "id": "16662",
+    "rank": 81,
+    "malId": 16662,
+    "title": "The Wind Rises",
+    "studio": "Studio Ghibli",
+    "description": "Although Jirou Horikoshi's nearsightedness prevents him from ever becoming a pilot, he leaves his hometown to study aeronautical engineering at Tokyo Imperial University for one simple purpose: to design and build planes just like his hero, Italia...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "completed",
+    "year": 2013,
+    "genres": [
+      "Drama",
+      "Romance"
+    ]
+  },
+  {
+    "id": "43",
+    "rank": 82,
+    "malId": 43,
+    "title": "Ghost in the Shell",
+    "studio": "Production I.G",
+    "description": "2029: A female cybernetic government agent, Major Motoko Kusanagi, and the Internal Bureau of Investigations are hot on the trail of “The Puppet Master,” a mysterious and threatening computer virus capable of infiltrating human hosts. Together wit...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "completed",
+    "year": 1995,
+    "genres": [
+      "Action",
+      "Psychological",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "12355",
+    "rank": 83,
+    "malId": 12355,
+    "title": "Wolf Children",
+    "studio": "MADHOUSE",
+    "description": "The theme of the film is the love between parents and children. The story covers 13 years and begins with a 19-year-old college student named Hana who encounters and falls in \"fairy tale-like\" love with a \"wolf man.\" After marrying the wolf man, H...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "completed",
+    "year": 2012,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance",
+      "Slice of Life"
+    ]
+  },
+  {
+    "id": "38826",
+    "rank": 84,
+    "malId": 38826,
+    "title": "Weathering With You",
+    "studio": "CoMix Wave",
+    "description": "High school student Hodaka leaves his home on an isolated island and moves to Tokyo, but he immediately becomes broke. He lives his days in isolation, but finally finds a job as a writer for a shady occult magazine. After he starts his job, the we...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "completed",
+    "year": 2019,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life",
+      "Supernatural"
+    ]
+  },
+  {
+    "id": "32",
+    "rank": 85,
+    "malId": 32,
+    "title": "Neon Genesis Evangelion: The End of Evangelion",
+    "studio": "Gainax",
+    "description": "NERV faces a brutal attack from SEELE, but with Asuka in a coma, and Shinji in a nervous breakdown, things soon turn into the surreal. This movie provides a concurrent ending to the final two episodes of the show Neon Genesis Evangelion. (Source: ...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "completed",
+    "year": 1997,
+    "genres": [
+      "Action",
+      "Drama",
+      "Mecha",
+      "Psychological",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "1033",
+    "rank": 86,
+    "malId": 1033,
+    "title": "Millennium Actress",
+    "studio": "MADHOUSE",
+    "description": "Millennium Actress blurs the lines between the past and the present, and truth and fiction, when a documentary filmmaker fulfills his quest to find the legendary actress Chiyoko Fujiwara, and learn why she mysteriously vanished at the height of he...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "completed",
+    "year": 2002,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ]
+  },
+  {
+    "id": "759",
+    "rank": 87,
+    "malId": 759,
+    "title": "Tokyo Godfathers",
+    "studio": "MADHOUSE",
+    "description": "In modern-day Tokyo, three homeless people’s lives are changed forever when they discover a baby girl at a garbage dump on Christmas Eve. As the New Year fast approaches, these three forgotten members of society band together to solve the mystery ...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "plan-to-watch",
+    "year": 2003,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama"
+    ]
+  },
+  {
+    "id": "572",
+    "rank": 88,
+    "malId": 572,
+    "title": "Nausicaä of the Valley of the Wind",
+    "studio": "Topcraft",
+    "description": "A thousand years after a global war, a seaside kingdom known as the Valley Of The Wind remains one of only a few areas still populated. Led by the courageous Princess Nausica&auml;, the people of the Valley are engaged in a constant struggle with ...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "completed",
+    "year": 1984,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "50594",
+    "rank": 89,
+    "malId": 50594,
+    "title": "Suzume",
+    "studio": "CoMix Wave",
+    "description": "The story follows Suzume, a 17-year-old girl from a quiet Kyushu town who meets a young man looking for a door. They find a door within ruins in the mountain, and Suzume opens it. Soon, more doors begin to open around Japan, bringing disasters fro...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "completed",
+    "year": 2022,
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Mystery",
+      "Supernatural"
+    ]
+  },
+  {
+    "id": "43603",
+    "rank": 90,
+    "malId": 43603,
+    "title": "The Boy and the Heron",
+    "studio": "Unknown",
+    "description": "The third release of the Japanese version of the 1876 song My Grandfather's Clock by American composer and songwriter Henry Clay Work that was broadcast on NHK's Minna no Uta program. It was performed by Ken Hirai and featured artwork by Masaki Sh...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "completed",
+    "year": 2000,
+    "genres": []
+  },
+  {
+    "id": "6675",
+    "rank": 91,
+    "malId": 6675,
+    "title": "Redline",
+    "studio": "MADHOUSE",
+    "description": "Redline is about the biggest and most deadly racing tournament in the universe. Only held once every five years, everyone wants to stake their claim to fame, including JP, a reckless dare-devil driver oblivious to speed limits with his ultra-custo...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "plan-to-watch",
+    "year": 2009,
+    "genres": [
+      "Action",
+      "Romance",
+      "Sci-Fi",
+      "Sports"
+    ]
+  },
+  {
+    "id": "36098",
+    "rank": 92,
+    "malId": 36098,
+    "title": "I Want to Eat Your Pancreas",
+    "studio": "Studio VOLN",
+    "description": "Spring time in April and the last of the cherry blossoms are still in bloom. The usually aloof bookworm with no interest in others comes across a book in a hospital waiting room. Handwritten on the cover are the words: \"Living with Dying.\" He soon...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "completed",
+    "year": 2018,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life"
+    ]
+  },
+  {
+    "id": "35851",
+    "rank": 93,
+    "malId": 35851,
+    "title": "Maquia: When the Promised Flower Blooms",
+    "studio": "P.A.WORKS",
+    "description": "The people of Iorph live far away from the lands of men, weaving the happenings of each day into a fabric called Hibiol. They live for centuries while maintaining their youthful appearance. Maquia, an orphaned Iorph girl, lives her life in an oasi...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "plan-to-watch",
+    "year": 2018,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Psychological"
+    ]
+  },
+  {
+    "id": "1943",
+    "rank": 94,
+    "malId": 1943,
+    "title": "Paprika",
+    "studio": "MADHOUSE",
+    "description": "Prepare to enter the realm of fantasy and imagination where reality and dreams collide in a kaleidoscopic mindscape of sheer visual genius. The magical tale centers on a revolutionary machine that allows scientists to enter and record a subject's ...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "plan-to-watch",
+    "year": 2006,
+    "genres": [
+      "Fantasy",
+      "Mystery",
+      "Psychological",
+      "Sci-Fi",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "2418",
+    "rank": 95,
+    "malId": 2418,
+    "title": "Sword of the Stranger",
+    "studio": "bones",
+    "description": "What qualifies a man as good or evil? Is it the amount of political power one attains, the quality of his swordsmanship, or how well he serves his lord? With the fall of the second shogunate Japan has sunk into a state of disarray historians now c...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "completed",
+    "year": 2007,
+    "genres": [
+      "Action",
+      "Adventure"
+    ]
+  },
+  {
+    "id": "7311",
+    "rank": 96,
+    "malId": 7311,
+    "title": "The Disappearance of Haruhi Suzumiya",
+    "studio": "Kyoto Animation",
+    "description": "It is mid-December, and SOS Brigade chief Haruhi Suzumiya announces that the Brigade is going to hold a Christmas party in their clubroom, with Japanese hotpot for dinner. The brigade members Kyon, Yuki Nagato, Mikuru Asahina and Itsuki Koizumi st...",
+    "category": "Movies",
+    "type": "movie",
+    "status": "plan-to-watch",
+    "year": 2010,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi",
+      "Supernatural"
+    ]
+  },
+  {
+    "id": "22319",
+    "rank": 97,
+    "malId": 22319,
+    "title": "Tokyo Ghoul",
+    "studio": "Studio Pierrot",
+    "description": "The suspense horror/dark fantasy story is set in Tokyo, which is haunted by mysterious \"ghouls\" who are devouring humans. People are gripped by the fear of these ghouls whose identities are masked in mystery. An ordinary college student named Kane...",
+    "category": "Shonen & Action",
+    "type": "series",
+    "status": "completed",
+    "year": 2014,
+    "genres": [
+      "Action",
+      "Drama",
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Supernatural"
+    ]
+  }
+]
